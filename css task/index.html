@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-logo">
+            <h2>Snap<span style="color: rgb(38, 210, 232);">X</span></h2>
+            <p>Photography Contest</p>
+        </div>
+        <ul class="navbar-links">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">PHOTOS & VIDEOS ▾</a></li>
+            <li><a href="#">CATEGORIES</a></li>
+            <li><a href="#">USERS</a></li>
+        </ul>
+        <div class="navbar-sign">
+            <button class="sign-btn"> Sign In / Up</button>
+        </div>
+
+        
+        <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+        <label for="menu-toggle" class="hamburger">
+            <span></span><span></span><span></span>
+        </label>
+        <ul class="mobile-menu">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">PHOTOS & VIDEOS</a></li>
+            <li><a href="#">CATEGORIES</a></li>
+            <li><a href="#">USERS</a></li>
+            <li><a href="#" style="color: rgb(38, 210, 232);">Sign In / Up</a></li>
+        </ul>
+    </nav>
+
+    <header class="header">
+      <h1 style="color: rgb(245, 245, 245);">Enter a world of <span style="color: rgb(38, 210, 232);">Photos</span> & Amazing 
+        <br><span style="color: rgb(38, 210, 232);">Awards</span></h1>  
+      <p style="color: rgb(245, 245, 245); text-align: center;">snapx Photography is a Professional website with 5 different HTML pages for maximu customizations. it is free for commercial <br>usage. 
+        This Bootstrap v5.1.3 CSS layout is provided by TemplateMO Free CSS Template</p>
+      <br>
+      <div class="header-buttons">
+        <button style="color: rgb(245, 245, 245); padding: 15px 50px; border-radius: 7px; cursor: pointer; background: transparent; border: 2px solid white;">Explore snapx contest</button>
+        <a href="https://tgtdc.in/home" target="_blank">
+            <button class="watch-video-btn">&#9654; Watch Our Video Now</button>
+        </a>
+      </div>
+    </header>
+
+   
+    <div class="slider-wrapper">
+        <button class="arrow-btn arrow-left" onclick="slideImages(-1)">&#8249;</button>
+        <div class="container-1" id="sliderTrack">
+            <div class="image-1"><img src="images/waiting-01.jpg" alt="image-1"></div>
+            <div class="image-2"><img src="images/waiting-03.jpg" alt="image-2"></div>
+            <div class="image-3"><img src="images/waiting-02.jpg" alt="image-3"></div>
+        </div>
+        <button class="arrow-btn arrow-right" onclick="slideImages(1)">&#8250;</button>
+    </div>
+
+    <br><br>
+
+    <h4 style="color: rgb(38, 210, 232); padding-left: 20px;">OUR CATEGORIES</h4>
+    <br>
+    <h3 style="padding-left: 20px;">CHECK OUT <span style="color: rgb(38, 210, 232);">POPULAR </span> CONTEST<span style="color: rgb(38, 210, 232);"> CATEGORIES</span></h3>
+
+    <div class="main-container">
+        <div class="container-2">
+            <img src="icon-01.png" alt="icon-01">
+            <div class="text-center">
+                <h3>Nature pic contest</h3>
+                <div class="contest-info">
+                    <p style="color: rgb(38, 210, 232);">126</p>
+                    <p>Available Contests</p>
+                </div>
+                <br>
+                <div class="popularimage-1"><img src="popular-01.png" alt="popular-01"></div>
+                <button class="button-1">Browse Nature Contest</button>
+            </div>
+        </div>
+        <div class="container-3">
+            <img src="icon-02.png" alt="icon-02">
+            <div class="text-center-2">
+                <h3>Random pic contest</h3>
+                <div class="contest-info-2">
+                    <p style="color: rgb(38, 210, 232);">126</p>
+                    <p>Available Contests</p>
+                </div>
+                <br>
+                <div class="popularimage-2"><img src="popular-02.png" alt="popular-02"></div>
+                <button class="button-2">Browse Random Contest</button>
+            </div>
+        </div>
+        <div class="container-4">
+            <img src="icon-03.png" alt="icon-03">
+            <div class="text-center-3">
+                <h3>Pitratic Pic contest</h3>
+                <div class="contest-info-3">
+                    <p style="color: rgb(38, 210, 232);">126</p>
+                    <p>Available Contests</p>
+                </div>
+                <br>
+                <div class="popularimage-3"><img src="popular-03.png" alt="popular-03"></div>
+                <button class="button-3">Browse Pitratic Contest</button>
+            </div>
+        </div>
+        <div class="container-5">
+            <img src="icon-04.png" alt="icon-04">
+            <div class="text-center-4">
+                <h3>Wildlife Pic contest</h3>
+                <div class="contest-info-4">
+                    <p style="color: rgb(38, 210, 232);">126</p>
+                    <p>Available Contests</p>
+                </div>
+                <br>
+                <div class="popularimage-4"><img src="popular-04.png" alt="popular-04"></div>
+                <button class="button-4">Browse Wildlife Contest</button>
+            </div>
+        </div>
+    </div>
+
+    <br>
+
+    <div class="main-container-2">
+        <h3 style="text-align: center; color: rgb(38, 210, 232);">CLOSED PHOTOGRAPHY CONTESTS</h3>
+        <h1 style="text-align: center; color: rgb(38, 210, 232);">Previous contests with <span style="color: black;">handpicked</span> Winners</h1>
+    </div>
+
+    <div class="winners-section">
+        <div class="winner-card">
+            <img src="closed-02.jpg" alt="winner-1">
+            <div class="winner-stats">
+                <div><h2>96 Participants</h2><h4 style="color: rgb(94,102,113);">Number Of Artists</h4></div>
+                <div><h2>410 Pictures</h2><h4 style="color: rgb(94,102,113);">Submitted Pics</h4></div>
+            </div>
+        </div>
+        <div class="winner-card">
+            <img src="closed-01.jpg" alt="winner-2">
+            <div class="winner-stats">
+                <div><h2>74 Participants</h2><h4 style="color: rgb(94,102,113);">Number Of Artists</h4></div>
+                <div><h2>284 Pictures</h2><h4 style="color: rgb(94,102,113);">Submitted Pics</h4></div>
+            </div>
+        </div>
+        <div class="winner-card">
+            <img src="closed-03.jpg" alt="winner-3">
+            <div class="winner-stats">
+                <div><h2>88 Participants</h2><h4 style="color: rgb(94,102,113);">Number Of Artists</h4></div>
+                <div><h2>364 Pictures</h2><h4 style="color: rgb(94,102,113);">Submitted Pics</h4></div>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin: 40px 0;">
+        <button class="browse-open-btn">Browse Open Contests</button>
+    </div>
+
+    <br><br>
+
+    <div class="pricing-container">
+        <h3 style="color: rgb(38, 210, 232); text-align: center;">Our pricing</h3>
+        <h1 style="text-align: center;">Photography <span style="color: rgb(38, 210, 232);">Contest plans </span> Pricing <span style="color: rgb(38, 210, 232);">Awards</span></h1>
+
+        <div class="plans-wrapper">
+
+            <div class="plan-card">
+                <img src="pricing-01.jpg" alt="basic-plan">
+                <h2 style="text-align: center;">Basic Plan</h2>
+                <hr class="plan-divider">
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Lorem Ipsum Dolores Sonte</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Songe Lorem Ipsum Dol</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Matrios Venga Heptuss</h3>
+                <h3 style="text-align: center; text-decoration: line-through;">Denim Sriacha Kogi</h3>
+                <h3 style="text-align: center; text-decoration: line-through;">Digital Photography Awards</h3>
+                <h2 style="text-align: center; color: rgb(38, 210, 232);">$25 USD</h2>
+                <button class="plan-btn">Choose This Plan</button>
+            </div>
+
+            <div class="plan-card">
+                <img src="pricing-02.jpg" alt="standard-plan">
+                <h2 style="text-align: center;">Standard Plan</h2>
+                <hr class="plan-divider">
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Lorem Ipsum Dolores Sonte</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Songe Lorem Ipsum Dol</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Matrios Venga Heptuss</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Denim Sriacha Kogi</h3>
+                <h3 style="text-align: center; text-decoration: line-through;">Digital Photography Awards</h3>
+                <h2 style="text-align: center; color: rgb(38, 210, 232);">$45 USD</h2>
+                <button class="plan-btn">Choose This Plan</button>
+            </div>
+
+            <div class="plan-card">
+                <img src="pricing-03.jpg" alt="advanced-plan">
+                <h2 style="text-align: center;">Advanced Plan</h2>
+                <hr class="plan-divider">
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Lorem Ipsum Dolores Sonte</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Songe Lorem Ipsum Dol</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Matrios Venga Heptuss</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Denim Sriacha Kogi</h3>
+                <h3 style="text-align: center; color: rgb(38, 210, 232);">Digital Photography Awards</h3>
+                <h2 style="text-align: center; color: rgb(38, 210, 232);">$85 USD</h2>
+                <button class="plan-btn">Choose This Plan</button>
+            </div>
+
+        </div>
+    </div>
+
+    <br><br>
+
+    <footer class="footer">
+    <p>Copyright © 2022 <strong>SnapX</strong> Photo Contest Co., Ltd. All rights reserved. Design: <strong>TemplateMo</strong></p>
+</footer>
+
+<script>
+    let currentSlide = 0;
+    const track = document.getElementById('sliderTrack');
+    const slides = track ? track.children : [];
+    const totalSlides = slides.length;
+
+    function slideImages(direction) {
+        currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
+        // Scroll the active image into view
+        if (slides[currentSlide]) {
+            slides[currentSlide].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+    }
+</script>
+
+</body>
+</html>
